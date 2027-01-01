@@ -114,7 +114,10 @@ open build/Badasseo.app
 
 <p align="center">
   <a href="https://github.com/ulBible">
-    <img src="docs/brand-logo.png" width="330" alt="Chakchak Works — the last block being set into place">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand-logo-dark.png">
+      <img src="docs/brand-logo.png" width="330" alt="Chakchak Works — the last block being set into place">
+    </picture>
   </a>
 </p>
 <p align="center">
